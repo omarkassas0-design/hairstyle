@@ -405,7 +405,7 @@ body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; 
 .v-home-booking-meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
 .v-home-booking-meta span{display:inline-flex;align-items:center;gap:6px;color:#987b73;font-size:10px}
 .v-home-booking>.v-btn{white-space:nowrap;padding:12px 19px;min-height:43px;font-size:11px}
-@media(max-width:700px){.v-home-booking{min-height:0;margin:20px 14px;padding:14px;grid-template-columns:96px minmax(0,1fr);gap:12px;border-radius:14px}.v-home-booking-photo{height:118px}.v-home-booking-copy h2{font-size:18px;margin:5px 0}.v-home-booking-copy p{font-size:10px;line-height:1.7}.v-home-booking-meta{gap:8px;margin-top:7px}.v-home-booking-meta span{font-size:9px}.v-home-booking>.v-btn{grid-column:1/-1;width:100%;min-height:39px;padding:9px 14px}.v-gallery{margin-top:24px}}
+@media(max-width:700px){.v-home-booking{min-height:0;margin:22px auto;padding:14px;grid-template-columns:96px minmax(0,1fr);gap:12px;border-radius:14px;width:calc(100% - 28px)}.v-home-booking-photo{height:118px}.v-home-booking-copy h2{font-size:18px;margin:5px 0}.v-home-booking-copy p{font-size:10px;line-height:1.7}.v-home-booking-meta{gap:8px;margin-top:7px}.v-home-booking-meta span{font-size:9px}.v-home-booking>.v-btn{grid-column:1/-1;width:100%;min-height:39px;padding:9px 14px}.v-gallery{margin-top:28px}}
 
 /* Results gallery and secure media management */
 .v-work-gallery{padding:78px 5.5%;background:#f7f1ec}
@@ -497,3 +497,10 @@ body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; 
  .v-booking-shell .v-services-alert button{align-self:flex-start}
  .v-booking-shell .v-footer{flex-wrap:wrap;justify-content:center;text-align:center}
 }
+
+/* Homepage order: compact booking occupies the former hero-gallery slot; original gallery remains below reviews. */
+.v-home-booking{min-height:190px;margin:28px auto;padding:18px 26px;grid-template-columns:170px minmax(0,1fr) auto;gap:24px}
+.v-home-booking-photo{height:150px}
+.v-home-booking-copy h2{font-size:clamp(21px,2.2vw,28px)}
+.v-gallery{margin-top:34px}
+@media(max-width:700px){.v-home-booking{margin:20px auto;padding:13px;grid-template-columns:88px minmax(0,1fr);gap:11px}.v-home-booking-photo{height:108px}.v-home-booking-copy h2{font-size:17px}.v-home-booking>.v-btn{grid-column:1/-1}.v-gallery{margin-top:24px}}
