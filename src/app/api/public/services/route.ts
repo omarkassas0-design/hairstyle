@@ -1,2 +1,0 @@
-import {NextResponse} from 'next/server';import {adminDb} from '@/lib/supabase';
-export async function GET(){try{const {data,error}=await adminDb().from('services').select('id,name_ar,name_en,description_ar,description_en,price_syp,duration_minutes').eq('is_active',true).order('sort_order');if(error)throw error;return NextResponse.json({services:data||[]},{headers:{'Cache-Control':'no-store'}})}catch{return NextResponse.json({services:[],error:'Services are not configured.'},{status:503})}}
